@@ -205,6 +205,9 @@
       .shell{box-shadow:5px 6px 0 #0d0c10}
       .art,.art:nth-child(2),.art:nth-child(3),.memory-photo,.memory-photo:nth-child(even){transform:none}
     }
+    .art-visual img.art-headshot{left:50%;right:auto;width:var(--headshot-width);object-position:50% var(--headshot-position);transform:translateX(-50%)}
+    .art-headshot-natural-divine{--headshot-width:122%;--headshot-position:10%}
+    .art-headshot-leverse{--headshot-width:155%;--headshot-position:9%}
     .art-visual .empty-tag{display:none}
     .art-visual.image-unavailable img,.art-visual.image-unavailable a{display:none}
     .art-visual.image-unavailable .empty-tag{display:block}
@@ -246,7 +249,7 @@
             <div class="art">
               <div class="art-visual">
                 <span class="symbol" aria-hidden="true">❦</span>
-                <img src="assets/Violet%20roses%20pfp%20art%20comm.jpg" alt="Natural Divine profile art by LusoVix" loading="lazy" onerror="this.parentElement.classList.add('image-unavailable')">
+                <img class="art-headshot art-headshot-natural-divine" src="assets/Violet%20roses%20pfp%20art%20comm.jpg" alt="Natural Divine profile art by LusoVix" loading="lazy" onerror="this.parentElement.classList.add('image-unavailable')">
                 <a href="assets/Violet%20roses%20pfp%20art%20comm.jpg" aria-haspopup="dialog" aria-label="Enlarge Natural Divine PFP"><span>Enlarge artwork</span></a>
                 <span class="empty-tag">Image unavailable</span>
               </div>
@@ -282,7 +285,7 @@
             <div class="art">
               <div class="art-visual">
                 <span class="symbol" aria-hidden="true">✦</span>
-                <img src="assets/leverse.png" alt="Leverse profile art by APradipta" loading="lazy" onerror="this.parentElement.classList.add('image-unavailable')">
+                <img class="art-headshot art-headshot-leverse" src="assets/leverse.png" alt="Leverse profile art by APradipta" loading="lazy" onerror="this.parentElement.classList.add('image-unavailable')">
                 <a href="assets/leverse.png" aria-haspopup="dialog" aria-label="Enlarge Leverse PFP"><span>Enlarge artwork</span></a>
                 <span class="empty-tag">Image unavailable</span>
               </div>
